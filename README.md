@@ -33,6 +33,7 @@ Backend is built with **Laravel API**, and frontend is built with **Flutter**.
 
 ## 📁 Project Structure
 forum-app/
+
 ├── forum-api/ # Laravel Backend
 └── forum-app/ # Flutter Mobile App
 
@@ -60,17 +61,17 @@ forum-app/
 - POST /api/login
 - POST /api/logout
   
-# Posts
+### Posts
 - GET    /api/feed
 - POST   /api/feed/store
 - DELETE /api/posts/{id}
   
-# -Comments
+### -Comments
 - POST /api/feed/comments/{feed_id}
 - GET  /api/feed/comments/{feed_id}
   
-# Likes
+### Likes
 - POST /api/feed/like/{id}
 
-## 👨‍💻 Author
+# 👨‍💻 Author
 # Built by: MOAAZ MOHAMMED
